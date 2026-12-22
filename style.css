@@ -57,4 +57,4 @@ a:focus-visible,button:focus-visible,[tabindex="-1"]:focus-visible{outline:3px s
 .back-to-top:hover{background:#263528}
 .back-to-top-footer{color:#c0f271;font:11px var(--mono);text-decoration:none}
 .back-to-top-footer:hover{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:760px){.back-to-top{right:5%;bottom:18px;width:46px;height:46px}.back-to-top-footer{font-size:10px}}
+@media(max-width:760px){.back-to-top{right:max(16px,5%);bottom:calc(18px + env(safe-area-inset-bottom));width:48px;height:48px;background:#172019ee;box-shadow:0 4px 18px #0008}.back-to-top-footer{font-size:10px}}
