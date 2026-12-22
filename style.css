@@ -58,5 +58,6 @@ a:focus-visible,button:focus-visible,[tabindex="-1"]:focus-visible{outline:3px s
 .back-to-top-footer{color:#c0f271;font:11px var(--mono);text-decoration:none}
 .back-to-top-footer:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:760px){.back-to-top{right:max(16px,5%);bottom:calc(18px + env(safe-area-inset-bottom));width:48px;height:48px;background:#172019ee;box-shadow:0 4px 18px #0008}.back-to-top-footer{font-size:10px}}
-.button.quiet{min-height:48px;padding:0 16px;border:1px solid #64716a;background:#171d1a;color:#f2f3ed}
-.button.quiet:hover{border-color:var(--green);background:#202a21;color:#fff}
+.button.secondary{min-height:48px;padding:0 16px;border:1px solid #829386;background:#18211b;color:#f5f7f2}
+.button.secondary span{color:var(--green)}
+.button.secondary:hover{border-color:var(--green);background:#202a21;color:#fff}
