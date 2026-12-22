@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0d0e">
-  <meta name="description" content="Michał Krysta — backend developer building reliable systems and thoughtful software.">
-  <title>Michał Krysta — Backend Developer</title>
+  <meta name="description" content="A little corner of the internet by Michał Krysta. Learn a bit about me and find my projects and links.">
+  <title>Michał Krysta — Personal site</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="grain" aria-hidden="true"></div>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Michał Krysta home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a>
@@ -19,6 +20,7 @@
     <a class="availability" href="https://www.linkedin.com/in/michal-krysta/"><span class="pulse"></span> Connect on LinkedIn <span class="arrow">↗</span></a>
   </header>
   <main id="home">
+    <span id="main-content" class="main-start" tabindex="-1"></span>
     <section class="hero wrap">
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I’M MICHAŁ <span class="muted">/ POLAND</span></p>
@@ -37,10 +39,17 @@
       <div class="section-head"><span class="number">01</span><span>ABOUT</span><span class="rule"></span></div>
       <div class="intro-grid"><h2>Curious by<br><span>nature.</span></h2><div class="intro-copy"><p class="lead">I like learning, making things, and finding thoughtful ways to solve everyday problems.</p><p>This page is a small introduction. I’ll share more about my projects and interests here as they take shape. If something resonates, say hello.</p><a class="inline-link" href="https://www.linkedin.com/in/michal-krysta/">Let’s connect <span>↗</span></a></div></div>
     </section>
-    <section class="work-section wrap" id="work"><div class="section-head"><span class="number">02</span><span>PROJECTS</span><span class="rule"></span></div><a class="project-card" href="https://github.com/michalkrysta"><div class="project-art"><div class="project-lines"><span></span><span></span><span></span><span></span></div><div class="project-symbol">✳</div><span class="project-art-label">A WORK IN PROGRESS</span></div><div class="project-info"><div><span class="project-type">MY CORNER OF THE INTERNET</span><h2>More to<br>come soon.</h2><p>I’m collecting a few things to share here. In the meantime, you can find me on GitHub or LinkedIn.</p></div><span class="project-link">Visit my GitHub <b>↗</b></span></div></a></section>
+    <section class="work-section wrap" id="work"><div class="section-head"><span class="number">02</span><span>IN PROGRESS</span><span class="rule"></span></div><a class="project-card" href="https://github.com/michalkrysta"><div class="project-art"><div class="project-lines"><span></span><span></span><span></span><span></span></div><div class="project-symbol">✳</div><span class="project-art-label">A WORK IN PROGRESS</span></div><div class="project-info"><div><span class="project-type">MY CORNER OF THE INTERNET</span><h2>More to<br>come soon.</h2><p>I’m collecting a few things to share here. In the meantime, you can find me on GitHub or LinkedIn.</p></div><span class="project-link">Visit my GitHub <b>↗</b></span></div></a></section>
     <section class="contact"><div class="wrap contact-inner"><p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD PROBLEM?</p><h2>Let’s build<br>something <span>solid.</span></h2><a class="contact-link" href="https://www.linkedin.com/in/michal-krysta/">Connect on LinkedIn <span>↗</span></a></div><div class="contact-decoration" aria-hidden="true">{&nbsp; }</div></section>
   </main>
-  <footer class="wrap"><a class="brand" href="#home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a><span class="footer-note">Built with care. Deployed with GitHub Pages.</span><span class="copyright">© <span id="year"></span></span></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <footer class="wrap"><a class="brand" href="#home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a><span class="footer-note">Built with care. Deployed with GitHub Pages.</span><a class="back-to-top-footer" href="#top">Back to top ↑</a><span class="copyright">© <span id="year"></span></span></footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const backToTop = document.querySelector('.back-to-top');
+    const updateBackToTop = () => backToTop.classList.toggle('is-visible', window.scrollY > 420);
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+  </script>
 </body>
 </html>
