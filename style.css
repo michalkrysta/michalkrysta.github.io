@@ -4,3 +4,46 @@
 /* More comfortable reading sizes and stronger contrast */
 body{font-size:16px}.topbar nav a,.availability{font-size:13px}.eyebrow,.section-head{font-size:12px}.hero-text{font-size:18px;line-height:1.75;max-width:470px}.button{font-size:13px}.hero-meta{font-size:10px}.intro-copy p{font-size:16px;line-height:1.85;color:#b5bdb7}.intro-copy .lead{font-size:20px;line-height:1.65;color:#f0f2ed}.inline-link{font-size:13px}.project-type,.project-art-label{font-size:10px}.project-info p{font-size:15px;line-height:1.75;color:#b2bbb4}.project-link{font-size:12px}.contact-link{font-size:13px}.footer-note,.copyright{font-size:11px}.muted{color:#a1aaa4}.visual-index{font-size:10px;color:#aab4aa}.node{font-size:11px}.brand-name{font-size:14px}
 @media(max-width:760px){.hero-text{font-size:17px}.intro-copy p{font-size:16px}.intro-copy .lead{font-size:19px}.project-info p{font-size:15px}.topbar nav a{font-size:12px}.availability{font-size:0}.hero-meta{font-size:9px}}
+@media(max-width:540px){
+  .wrap{width:90%}
+  .topbar{height:68px;padding:0 5%;gap:12px}
+  .brand{gap:7px;flex-shrink:0}
+  .brand-name{display:none}
+  .topbar nav{gap:18px;margin-left:auto}
+  .topbar nav a{font-size:12px}
+  .availability{display:none}
+  .hero{padding:53px 0 31px;gap:12px}
+  .eyebrow{font-size:10px;gap:8px;margin-bottom:21px}
+  .hero h1{font-size:clamp(54px,13vw,68px)}
+  .hero-text{font-size:16px;line-height:1.7;margin:20px 0}
+  .hero-actions{align-items:flex-start;flex-wrap:wrap;gap:16px}
+  .button{font-size:12px;gap:12px}
+  .button.primary{padding:13px 14px}
+  .visual{height:min(78vw,320px);min-height:250px}
+  .node-a{left:10%;top:17%}.node-b{right:4%;top:46%}.node-c{left:12%;bottom:16%}
+  .visual-index{left:7px;bottom:10px;font-size:8px}
+  .hero-meta{gap:12px;font-size:8px;line-height:1.5}
+  .hero-meta span:last-child{text-align:right}
+  .intro-section,.work-section{padding:49px 0 58px}
+  .section-head{font-size:10px}
+  .intro-grid{margin-top:32px;gap:16px}
+  .intro-grid h2,.contact h2{font-size:clamp(40px,10vw,51px)}
+  .intro-copy .lead{font-size:18px}
+  .intro-copy p{font-size:15px;line-height:1.75}
+  .project-card{margin-top:31px}
+  .project-art{min-height:210px}
+  .project-info{min-height:245px;padding:22px 20px}
+  .project-info h2{font-size:30px}
+  .project-info p{font-size:15px}
+  .contact{padding:55px 0 59px}
+  .contact-decoration{right:-22%;top:38%;font-size:155px}
+  footer{min-height:66px}
+}
+@media(max-width:360px){
+  .wrap{width:92%}
+  .topbar{padding:0 4%}
+  .topbar nav{gap:13px}
+  .hero h1{font-size:53px}
+  .hero-meta{font-size:7px}
+  .project-info{padding-inline:17px}
+}
