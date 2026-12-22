@@ -42,10 +42,16 @@
     <section class="work-section wrap" id="work"><div class="section-head"><span class="number">02</span><span>IN PROGRESS</span><span class="rule"></span></div><a class="project-card" href="https://github.com/michalkrysta"><div class="project-art"><div class="project-lines"><span></span><span></span><span></span><span></span></div><div class="project-symbol">✳</div><span class="project-art-label">A WORK IN PROGRESS</span></div><div class="project-info"><div><span class="project-type">MY CORNER OF THE INTERNET</span><h2>More to<br>come soon.</h2><p>I’m collecting a few things to share here. In the meantime, you can find me on GitHub or LinkedIn.</p></div><span class="project-link">Visit my GitHub <b>↗</b></span></div></a></section>
     <section class="contact"><div class="wrap contact-inner"><p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD PROBLEM?</p><h2>Let’s build<br>something <span>solid.</span></h2><a class="contact-link" href="https://www.linkedin.com/in/michal-krysta/">Connect on LinkedIn <span>↗</span></a></div><div class="contact-decoration" aria-hidden="true">{&nbsp; }</div></section>
   </main>
-  <footer class="wrap"><a class="brand" href="#home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a><span class="footer-note">Built with care. Deployed with GitHub Pages.</span><a class="back-to-top-footer" href="#top">Back to top ↑</a><span class="copyright">© <span id="year"></span></span></footer>
+  <footer class="wrap"><a class="brand" href="#home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a><span class="footer-note">Built with care. Deployed with GitHub Pages.</span><a class="back-to-top-footer" href="#top">Back to top ↑</a><span class="copyright"><span id="commit-id" aria-label="Deployed commit"></span> © <span id="year"></span></span></footer>
   <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></a>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    fetch('https://api.github.com/repos/michalkrysta/michalkrysta.github.io/commits/main', { cache: 'no-store' })
+      .then(response => response.ok ? response.json() : Promise.reject(response.status))
+      .then(commit => {
+        document.getElementById('commit-id').textContent = commit.sha.slice(0, 7);
+      })
+      .catch(() => {});
     const backToTop = document.querySelector('.back-to-top');
     const updateBackToTop = () => {
       const mobile = window.matchMedia('(max-width: 760px)').matches;
