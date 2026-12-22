@@ -3,26 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5f0">
-  <meta name="description" content="A little corner of the internet. Get to know me and see what I'm working on.">
-  <title>Hi, I'm Michał</title>
+  <meta name="theme-color" content="#0b0d0e">
+  <meta name="description" content="Michał Krysta — backend developer building reliable systems and thoughtful software.">
+  <title>Michał Krysta — Backend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar"><a class="wordmark" href="#start"><span class="mark">m.</span> my little corner</a><a class="top-link" href="mailto:czesc@example.com">Get in touch <span aria-hidden="true">↗</span></a></header>
-  <main id="start">
-    <section class="hero">
-      <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> NICE TO MEET YOU</p><h1>Hi, I'm<br><em>Michał.</em></h1><p class="intro">This is my little corner of the internet. Here you'll find a bit about me, things I'm making, and ideas I'd like to share.</p><a class="button" href="#about">Get to know me <span aria-hidden="true">↓</span></a></div>
-      <div class="art" aria-label="Abstract illustration of a sun over rolling hills" role="img"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><span class="art-note">a moment to pause<br>№ 001</span><span class="sparkle">✳</span></div>
-      <span class="side-note">MAKING · LEARNING · EXPLORING</span>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Michał Krysta home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#stack">Stack</a><a href="#work">Work</a></nav>
+    <a class="availability" href="https://github.com/michalkrysta"><span class="pulse"></span> Open to interesting work <span class="arrow">↗</span></a>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BACKEND DEVELOPER <span class="muted">/ POLAND</span></p>
+        <h1>Building the<br>things <span>behind</span><br>the screen.</h1>
+        <p class="hero-text">I’m Michał — a backend developer who enjoys turning complex problems into reliable, well-structured software.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="button quiet" href="https://github.com/michalkrysta">GitHub profile <span>↗</span></a></div>
+      </div>
+      <div class="visual" aria-label="Abstract server architecture illustration" role="img">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div><div class="visual-core"><span class="core-glyph">{ }</span><span class="core-caption">SYSTEM<br>ONLINE</span></div>
+        <span class="node node-a">API <i></i></span><span class="node node-b">DATA <i></i></span><span class="node node-c">QUEUE <i></i></span>
+        <span class="visual-index">FIG. 01 — THE ENGINE ROOM</span><span class="visual-cross cross-a">+</span><span class="visual-cross cross-b">+</span>
+      </div>
+      <div class="hero-meta"><span>DESIGNING FOR THE LONG RUN</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
     </section>
-    <section class="about" id="about"><div class="section-label">01 / A FEW WORDS</div><div class="about-copy"><h2>I like making<br>things <span>that matter.</span></h2><p>I'm curious about the world and the people in it. Day to day, I look for good ideas, learn new things, and turn inspiration into real projects.</p><p>This site will grow along with me. I'll be adding projects and notes soon, so feel free to stop by again.</p><a class="text-link" href="mailto:czesc@example.com">Have an idea? Let's talk <span>↗</span></a></div></section>
-    <section class="bottom"><p>Every good thing starts with a hello.</p><a href="mailto:czesc@example.com">czesc@example.com ↗</a></section>
+    <section class="intro-section wrap" id="about">
+      <div class="section-head"><span class="number">01</span><span>ABOUT</span><span class="rule"></span></div>
+      <div class="intro-grid"><h2>Good software<br>feels <span>inevitable.</span></h2><div class="intro-copy"><p class="lead">Clear boundaries. Reliable data. Systems that stay understandable as they grow.</p><p>I work mostly on the backend, where product ideas meet APIs, databases, and the practical details that make software dependable. I care about thoughtful architecture, readable code, and shipping useful things.</p><a class="inline-link" href="https://github.com/michalkrysta">More about what I build <span>↗</span></a></div></div>
+    </section>
+    <section class="stack-section" id="stack"><div class="wrap"><div class="section-head"><span class="number">02</span><span>TOOLS & FOCUS</span><span class="rule"></span></div><div class="stack-grid"><div><p class="stack-kicker">MY EVERYDAY TOOLKIT</p><h2>Practical by<br><span>design.</span></h2><p class="stack-note">The right tool is the one that makes the system easier to build, run, and maintain.</p></div><div class="stack-list"><div class="stack-row"><span class="stack-id">01</span><strong>Languages</strong><span>C# · SQL · JavaScript</span><span class="row-mark">↗</span></div><div class="stack-row"><span class="stack-id">02</span><strong>Backend</strong><span>.NET · ASP.NET Core · REST APIs</span><span class="row-mark">↗</span></div><div class="stack-row"><span class="stack-id">03</span><strong>Data</strong><span>SQL Server · PostgreSQL</span><span class="row-mark">↗</span></div><div class="stack-row"><span class="stack-id">04</span><strong>Workflow</strong><span>Git · Docker · CI/CD</span><span class="row-mark">↗</span></div></div></div></div></section>
+    <section class="work-section wrap" id="work"><div class="section-head"><span class="number">03</span><span>SELECTED WORK</span><span class="rule"></span></div><a class="project-card" href="https://github.com/michalkrysta"><div class="project-art"><div class="project-lines"><span></span><span></span><span></span><span></span></div><div class="project-symbol">{<b>·</b>}</div><span class="project-art-label">PUBLIC REPOSITORIES</span></div><div class="project-info"><div><span class="project-type">CODE / PROJECTS</span><h2>Things I’m<br>working on.</h2><p>Explore my repositories, experiments, and the ideas behind them.</p></div><span class="project-link">View on GitHub <b>↗</b></span></div></a></section>
+    <section class="contact"><div class="wrap contact-inner"><p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD PROBLEM?</p><h2>Let’s build<br>something <span>solid.</span></h2><a class="contact-link" href="https://github.com/michalkrysta">Find me on GitHub <span>↗</span></a></div><div class="contact-decoration" aria-hidden="true">{&nbsp; }</div></section>
   </main>
-  <footer><span>© <span id="year"></span> Michał</span><span>Made with curiosity <span class="heart">♥</span></span></footer>
+  <footer class="wrap"><a class="brand" href="#home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a><span class="footer-note">Built with care. Deployed with GitHub Pages.</span><span class="copyright">© <span id="year"></span></span></footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

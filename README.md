@@ -1,10 +1,13 @@
-# Moje miejsce — strona statyczna
+# Michał Krysta — Portfolio
 
-Gotowa strona HTML/CSS, bez procesu budowania. Żeby opublikować ją na GitHub Pages:
+A responsive, static portfolio site built with plain HTML and CSS. No build step or runtime dependencies are required.
 
-1. Utwórz repozytorium `twojanazwa.github.io` na GitHubie.
-2. Wgraj `index.html` i `style.css` do głównego folderu repozytorium.
-3. W repozytorium otwórz **Settings → Pages**, wybierz gałąź `main` i folder `/ (root)`.
-4. Strona pojawi się pod `https://twojanazwa.github.io`.
+## Run locally
 
-Przed publikacją podmień Michała i adres `czesc@example.com` na swoje dane.
+Open `index.html` in a browser, or serve this directory with any static file server.
+
+## Deploy with GitHub Pages
+
+This repository is configured to publish from the `main` branch at the repository root. Push commits to `main` and GitHub Pages will deploy the updated files automatically.
+
+Live site: <https://michalkrysta.github.io>
