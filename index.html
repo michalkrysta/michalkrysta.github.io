@@ -36,29 +36,45 @@
   <main id="home">
     <span id="main-content" class="main-start" tabindex="-1"></span>
     <section class="hero wrap">
-      <div class="hero-copy">
+      <div class="hero-copy" data-reveal>
         <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I’M MICHAŁ <span class="muted">/ KRAKÓW, POLAND</span></p>
         <h1>Building the<br>things <span>behind</span><br>the screen.</h1>
         <p class="hero-text">I’m Michał. This is my little corner of the internet — a place to share what I care about and what I’m working on.</p>
         <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="button secondary" href="https://www.linkedin.com/in/michal-krysta/">LinkedIn <span>↗</span></a></div>
       </div>
-      <div class="visual" aria-label="Abstract illustration of connected ideas" role="img">
+      <div class="visual" data-reveal data-reveal-delay="120" aria-label="Abstract illustration of connected ideas" role="img">
         <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div><div class="visual-core"><span class="core-glyph">{ }</span><span class="core-caption">SYSTEM<br>ONLINE</span></div>
         <span class="node node-a">IDEAS <i></i></span><span class="node node-b">PEOPLE <i></i></span><span class="node node-c">PROJECTS <i></i></span>
         <span class="visual-index">WHAT MATTERS TO ME</span><span class="visual-cross cross-a">+</span><span class="visual-cross cross-b">+</span>
       </div>
-      <div class="hero-meta"><span>DESIGNING FOR THE LONG RUN</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
+      <div class="hero-meta" data-reveal><span>DESIGNING FOR THE LONG RUN</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
     </section>
     <section class="intro-section wrap" id="about">
-      <div class="section-head"><span class="number">01</span><span>ABOUT</span><span class="rule"></span></div>
-      <div class="intro-grid"><h2>Curious by<br><span>nature.</span></h2><div class="intro-copy"><p class="lead">I like learning, making things, and finding thoughtful ways to solve everyday problems.</p><p>This page is a small introduction. I’ll share more about my projects and interests here as they take shape. If something resonates, say hello.</p><a class="inline-link" href="https://www.linkedin.com/in/michal-krysta/">Let’s connect <span>↗</span></a></div></div>
+      <div class="section-head" data-reveal><span class="number">01</span><span>ABOUT</span><span class="rule"></span></div>
+      <div class="intro-grid" data-reveal><h2>Curious by<br><span>nature.</span></h2><div class="intro-copy"><p class="lead">I like learning, making things, and finding thoughtful ways to solve everyday problems.</p><p>This page is a small introduction. I’ll share more about my projects and interests here as they take shape. If something resonates, say hello.</p><a class="inline-link" href="https://www.linkedin.com/in/michal-krysta/">Let’s connect <span>↗</span></a></div></div>
     </section>
-    <section class="work-section wrap" id="work"><div class="section-head"><span class="number">02</span><span>IN PROGRESS</span><span class="rule"></span></div><a class="project-card" href="https://github.com/michalkrysta"><div class="project-art"><div class="project-lines"><span></span><span></span><span></span><span></span></div><div class="project-symbol">✳</div><span class="project-art-label">A WORK IN PROGRESS</span></div><div class="project-info"><div><span class="project-type">MY CORNER OF THE INTERNET</span><h2>More to<br>come soon.</h2><p>I’m collecting a few things to share here. In the meantime, you can find me on GitHub or LinkedIn.</p></div><span class="project-link">Visit my GitHub <b>↗</b></span></div></a></section>
+    <section class="work-section wrap" id="work"><div class="section-head" data-reveal><span class="number">02</span><span>IN PROGRESS</span><span class="rule"></span></div><a class="project-card" data-reveal href="https://github.com/michalkrysta"><div class="project-art"><div class="project-lines"><span></span><span></span><span></span><span></span></div><div class="project-symbol">✳</div><span class="project-art-label">A WORK IN PROGRESS</span></div><div class="project-info"><div><span class="project-type">MY CORNER OF THE INTERNET</span><h2>More to<br>come soon.</h2><p>I’m collecting a few things to share here. In the meantime, you can find me on GitHub or LinkedIn.</p></div><span class="project-link">Visit my GitHub <b>↗</b></span></div></a></section>
     <section class="contact"><div class="wrap contact-inner"><p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD PROBLEM?</p><h2>Let’s build<br>something <span>solid.</span></h2><a class="contact-link" href="https://www.linkedin.com/in/michal-krysta/">Connect on LinkedIn <span>↗</span></a></div><div class="contact-decoration" aria-hidden="true">{&nbsp; }</div></section>
   </main>
   <footer class="wrap"><a class="brand" href="#home"><span class="brand-icon">mk<span>_</span></span><span class="brand-name">Michał Krysta</span></a><span class="footer-note">Built with care. Deployed with GitHub Pages.</span><a class="back-to-top-footer" href="#top">Back to top ↑</a><span class="copyright"><span id="commit-id" aria-label="Deployed commit"></span> © <span id="year"></span></span></footer>
   <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></a>
   <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      document.body.classList.add('has-reveal');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+      document.querySelectorAll('[data-reveal]').forEach(element => {
+        const delay = element.dataset.revealDelay;
+        if (delay) element.style.transitionDelay = delay + 'ms';
+        revealObserver.observe(element);
+      });
+    }
     document.getElementById('year').textContent = new Date().getFullYear();
     fetch('https://api.github.com/repos/michalkrysta/michalkrysta.github.io/commits/main', { cache: 'no-store' })
       .then(response => response.ok ? response.json() : Promise.reject(response.status))
